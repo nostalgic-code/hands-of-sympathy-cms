@@ -1,0 +1,111 @@
+{
+  "services": [
+    { "id": 1, "num": "01", "tag": "Core Service", "title": "Compassionate Care", "desc": "Targeted modalities for psychological difficulties including stress, depression, PTSD, and anxiety disorders." },
+    { "id": 2, "num": "02", "tag": "Specialist",   "title": "Neurodevelopmental Assessments", "desc": "ADOS-2, ADIR, and CAT-Q assessments identifying traits aligning with Autism Spectrum Conditions." },
+    { "id": 3, "num": "03", "tag": "Assessment",   "title": "Psychometric Testing", "desc": "Determining if a diagnosis sufficiently describes the challenges a young person faces." },
+    { "id": 4, "num": "04", "tag": "Group",        "title": "Family Workshops", "desc": "Educational resources and therapeutic guidance for collective family healing and growth." },
+    { "id": 5, "num": "05", "tag": "Therapy",      "title": "1:1 Therapy Sessions", "desc": "Personalized one-on-one sessions using evidence-based cognitive behavioral therapy approaches." }
+  ],
+  "stats": [
+    { "id": 1, "label": "Years of Experience",    "value": "14+",  "suffix": "" },
+    { "id": 2, "label": "Response Time",          "value": "24hr", "suffix": "" },
+    { "id": 3, "label": "Integrated Modalities",  "value": "3",    "suffix": "" }
+  ],
+  "about": {
+    "name": "Felix Ndebele",
+    "title": "Cognitive Behavioural Therapist",
+    "location": "Birmingham & NHS Nationwide",
+    "bio": [
+      "I am a Cognitive Behavioural Therapist (CBT) with full BABCP accreditation and NMC registration. For over 14 years, I have dedicated my work to promoting the mental well-being of people and improving their understanding of their mental health conditions and needs.",
+      "I have completed Acceptance and Commitment Therapy (ACT) and Compassion-Focused Therapy (CFT) — particularly valuable when working with patients experiencing psychological difficulties from long-term health conditions like Chronic Fatigue Syndrome, Chronic Pain, and Functional Neurological Disorder.",
+      "I have also completed Narrative Exposure Therapy (NET) for PTSD. I currently work as a CBT therapist in private practice in Birmingham and in the NHS. My partner, a clinical Registered Mental Health Nurse within CAMHS, joins me in supporting young people with neurodevelopmental concerns and their Educational Healthcare Plans."
+    ],
+    "credentials": [
+      { "id": 1, "abbr": "BABCP", "full": "British Association for Behavioural & Cognitive Psychotherapies" },
+      { "id": 2, "abbr": "NMC",   "full": "Nursing and Midwifery Council Registration" },
+      { "id": 3, "abbr": "ACT",   "full": "Acceptance and Commitment Therapy" },
+      { "id": 4, "abbr": "CFT",   "full": "Compassion-Focused Therapy" },
+      { "id": 5, "abbr": "NET",   "full": "Narrative Exposure Therapy for PTSD" }
+    ],
+    "values": [
+      { "id": 1, "title": "Personalized",   "desc": "We tailor every intervention to your unique needs, personality, and circumstances. No two journeys are the same — nor should treatment be." },
+      { "id": 2, "title": "Cultural",       "desc": "We adapt our approach based on your background, preferences, and lived experiences. Culturally sensitive care is foundational, not optional." },
+      { "id": 3, "title": "Evidence-Based", "desc": "Every technique is grounded in scientific research and proven therapeutic frameworks — CBT, ACT, and CFT — for measurable, lasting outcomes." }
+    ]
+  },
+  "modalities": [
+    { "id": 1, "abbr": "CBT", "full": "Cognitive Behavioural Therapy",  "tag": "Identify · Challenge · Change",  "body": "CBT works by helping you understand the connection between thoughts, feelings, and behaviours. Negative thought patterns — often automatic and deeply ingrained — maintain cycles of anxiety and depression. Through structured sessions, you learn to identify these patterns, question their validity, and replace them with more balanced perspectives." },
+    { "id": 2, "abbr": "ACT", "full": "Acceptance & Commitment Therapy", "tag": "Accept · Connect · Commit",        "body": "Unlike approaches that try to eliminate difficult thoughts, ACT teaches you to accept them without letting them control you. By developing psychological flexibility — the ability to be present with discomfort while moving toward what matters — you build a life of meaning even in the presence of pain." },
+    { "id": 3, "abbr": "CFT", "full": "Compassion-Focused Therapy",      "tag": "Understand · Soothe · Flourish",  "body": "CFT addresses the deep shame and self-criticism that underlies many mental health conditions. Drawing on evolutionary psychology and neuroscience, it helps you activate your brain's self-soothing system and turn it inward. Especially powerful for those with high shame, trauma, or difficulties from long-term health conditions." }
+  ],
+  "workshop_page": {
+    "hero_tag": "Family & Community Workshops",
+    "hero_heading_1": "Understanding",
+    "hero_heading_2": "Neurodiversity",
+    "hero_subtitle": "A community-led workshop designed to equip families, educators, and carers with a deeper understanding of neurodevelopmental conditions — and the practical tools to support every person in their care.",
+    "hero_image": "/image1.png",
+    "topics_heading_1": "Four pillars of",
+    "topics_heading_2": "understanding",
+    "topics_subtitle": "The workshop is designed as a teaser into the world of neurodiversity — practical, accessible, and rooted in the same evidence-based approach Felix brings to his clinical practice.",
+    "topics": [
+      { "id": 1, "num": "01", "tag": "Foundation",   "title": "What is Neurodiversity?",       "desc": "Neurodiversity describes the natural variation in how human brains work. It is not a mental illness — it is a lifelong difference that requires understanding, acceptance, and the right environment to flourish." },
+      { "id": 2, "num": "02", "tag": "Identification","title": "Recognising Early Signs",       "desc": "Early identification changes outcomes. We explore the developmental milestones, the signs of ASD, ADHD, and Specific Learning Disorders, and how caregivers and educators can spot them before they become barriers." },
+      { "id": 3, "num": "03", "tag": "Empowerment",  "title": "A Strengths-Based Approach",    "desc": "Neurodivergent individuals often carry remarkable strengths — deep focus, creativity, pattern recognition, and more. The workshop shifts the lens from deficit to potential, equipping families to build on what a child can do." },
+      { "id": 4, "num": "04", "tag": "Action",       "title": "Practical Support Strategies",  "desc": "From behavioral therapy to occupational support, social skills training, and parent-led home strategies — attendees leave with actionable tools that make a real difference in the classroom and at home." }
+    ],
+    "video_heading_1": "From the",
+    "video_heading_2": "workshop floor",
+    "video_path": "/workshop.mp4",
+    "video_caption": "A glimpse into the energy and engagement that defines a Hands of Sympathy workshop. Every session is tailored to the community it serves — interactive, open, and rooted in compassion.",
+    "venues_heading_1": "Where we've",
+    "venues_heading_2": "made an impact",
+    "venues_subtitle": "Since launching the neurodiversity workshops, Felix has reached families, schools, and congregations across Bulawayo — bringing evidence-based insight directly into communities that need it most.",
+    "cta_quote": "\"Bring this conversation to your school, church, or organisation.\"",
+    "cta_body": "Felix delivers tailored sessions for schools, religious communities, and organisations across the UK and internationally. Each workshop is adapted to your audience — always practical, always compassionate."
+  },
+  "workshops": [
+    {
+      "id": 1,
+      "name": "Fairview Adventist Primary School",
+      "location": "Fairview, Bulawayo",
+      "description": "A morning of learning and discovery for parents, teachers, and community members at Fairview Adventist Primary School. The session explored neurodevelopmental differences and how schools can better support every learner.",
+      "images": ["/FAIR1.jpg","/FAIR2.jpg","/FAIR3.jpg","/FAIR4.jpg","/FAIR5.jpg","/FAIR6.jpg","/FAIR7.jpg","/FAIR8.jpg","/fair9.jpg"],
+      "videos": [],
+      "status": "published"
+    },
+    {
+      "id": 2,
+      "name": "Bulawayo Adventist High School",
+      "location": "Bulawayo",
+      "description": "Secondary school educators and students joined Felix for an engaging session on neurodiversity, mental health, and the importance of inclusive environments in high school settings.",
+      "images": ["/BAHS1.jpg","/bahs2.jpg"],
+      "videos": [],
+      "status": "published"
+    },
+    {
+      "id": 3,
+      "name": "Pelandaba Adventist Primary School",
+      "location": "Pelandaba, Bulawayo",
+      "description": "Families and teachers came together at Pelandaba Adventist Primary School to understand how neurodivergent children experience the world — and how small changes in approach can unlock tremendous potential.",
+      "images": ["/phela1.jpg","/phela2.jpg","/phela3.jpg"],
+      "videos": [],
+      "status": "published"
+    },
+    {
+      "id": 4,
+      "name": "Makhokhoba SDA Church",
+      "location": "Makhokhoba, Bulawayo",
+      "description": "A community gathering at Makhokhoba SDA Church brought together congregation members and families to break down stigma around neurodevelopmental conditions and foster a culture of compassion.",
+      "images": ["/SDA1.jpg","/SDA2.jpg","/SDA3.jpg","/SDA4.jpg","/SDA5.jpg","/SDA6.jpg"],
+      "videos": [],
+      "status": "published"
+    }
+  ],
+  "submissions": [
+    { "id": 1, "first_name": "Sarah",   "last_name": "Johnson",  "email": "sarah.j@example.com",  "phone": "+44 7700 900001", "service": "Anxiety & Stress",             "preferred_time": "Morning (9-12)",   "message": "I have been struggling with work-related anxiety for a while now and would love to explore therapy options.", "status": "Pending",    "created_at": "2026-03-20T09:14:00Z" },
+    { "id": 2, "first_name": "Marcus",  "last_name": "Williams", "email": "m.williams@example.com","phone": "+44 7700 900002", "service": "1:1 CBT Sessions",             "preferred_time": "Evening (5-7)",    "message": "Looking for CBT support following a difficult period. Would like to discuss options.", "status": "Contacted", "created_at": "2026-03-19T14:32:00Z" },
+    { "id": 3, "first_name": "Amara",   "last_name": "Osei",     "email": "amara.o@example.com",  "phone": "+44 7700 900003", "service": "Neurodevelopmental Assessments","preferred_time": "Afternoon (12-5)", "message": "My son is 8 and we suspect he may be on the autism spectrum. Seeking an assessment.", "status": "Pending",    "created_at": "2026-03-18T11:05:00Z" },
+    { "id": 4, "first_name": "James",   "last_name": "Carter",   "email": "j.carter@example.com", "phone": "+44 7700 900004", "service": "PTSD Treatment",               "preferred_time": "Flexible",         "message": "", "status": "Closed",    "created_at": "2026-03-15T08:50:00Z" },
+    { "id": 5, "first_name": "Priya",   "last_name": "Sharma",   "email": "priya.s@example.com",  "phone": "+44 7700 900005", "service": "Family Workshop",              "preferred_time": "Morning (9-12)",   "message": "Interested in booking a family workshop for our community centre in Birmingham.", "status": "Contacted", "created_at": "2026-03-14T16:20:00Z" }
+  ]
+}
